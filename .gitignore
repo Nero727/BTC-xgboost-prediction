@@ -1,0 +1,20 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+data/
+*.pyc
+*.pyo
+*.pyd
+
+# kept out of the public copy (2026-11-28)
+.venv/
+venv/
+data1/
+data2/
+Papers/
+NFI5MOHO_WIP/.venv/
+NFI5MOHO_WIP/NFI/user_data/data*/
+NFI5MOHO_WIP/NFI/user_data/backtest_results/
+*.feather
+*.xlsx
+*.parquet

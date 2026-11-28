@@ -1,0 +1,74 @@
+{
+  "use_exit_signal": true,
+  "exit_profit_only": false,
+  "ignore_roi_if_entry_signal": true,
+  "enable_protections": true,
+  "use_strategy_protections": true,
+  "max_open_trades": 1,
+  "stake_currency": "USDC",
+  "stake_amount": "unlimited",
+  "fiat_display_currency": "USD",
+  "dry_run": true,
+  "timezone": "Europe/Berlin",
+
+  "datadir": "C:/Users/walte/OneDrive/Dokumente/Project_XGBoost/BTC-xgboost-prediction/NFI5MOHO_WIP/NFI/user_data/data",
+  "dataformat_ohlcv": "feather",
+
+  "exchange": {
+    "name": "binance",
+    "trading_mode": "spot",
+    "key": "",
+    "secret": "",
+    "ccxt_config": {
+      "enableRateLimit": true
+    },
+    "ccxt_async_config": {}
+  },
+
+  "entry_pricing": {
+    "price_side": "same",
+    "use_order_book": false,
+    "price_last_balance": 0.0,
+    "check_depth_of_market": { "enabled": false }
+  },
+  "exit_pricing": {
+    "price_side": "same",
+    "use_order_book": false,
+    "price_last_balance": 0.0,
+    "check_depth_of_market": { "enabled": false }
+  },
+
+  "timeframe": "5m",
+
+  "pairlists": [
+    {
+      "method": "StaticPairList",
+      "pair_whitelist": []
+    }
+  ],
+
+  "edge": {
+    "enabled": false
+  },
+
+  "telegram": {
+    "enabled": false,
+    "token": "",
+    "chat_id": ""
+  },
+
+  "api_server": {
+    "enabled": false,
+    "listen_ip_address": "127.0.0.1",
+    "listen_port": 8080,
+    "username": "",
+    "password": "",
+    "ws_token": [],
+    "jwt_secret_key": "",
+    "CORS_origins": [],
+    "verbosity": "error"
+  },
+
+  "strategy": "NFI5MOHO_WIP",
+  "strategy_path": "C:/Users/walte/OneDrive/Dokumente/Project_XGBoost/BTC-xgboost-prediction/NFI5MOHO_WIP/NFI/user_data/strategies"
+}
